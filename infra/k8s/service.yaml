@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: crazy-diya-68f3946482-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: crazy-diya-68f3946482
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
